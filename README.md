@@ -24,4 +24,4 @@ The attractive price of jelly plugs might lead us to consider them the best opti
 
 ## Final Thoughts
 
-Before buying your anal plug, keep in mind these points and choose the best anal plug as per the requirement. Visit the website of Sextoymart and find out the best one according to your needs.
+Before buying your anal plug, keep in mind these points and choose the best anal plug as per the requirement. Visit the website of [Sextoymart](https://www.sextoymart.in/) and find out the best one according to your needs.
